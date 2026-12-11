@@ -1,16 +1,15 @@
 ---
 source-git-commit: c6f747ebd6d1b17834f1af0837609a148804f8a9
-workflow-type: ht
-source-wordcount: '177'
-ht-degree: 100%
-
+workflow-type: tm+mt
+source-wordcount: '176'
+ht-degree: 0%
 ---
 # Licence MIT
 
-© Copyright 2021 Adobe. All rights reserved.
+© Copyright 2021 Adobe. Tous droits réservés.
 
-Cette licence accorde gratuitement l’autorisation à toute personne qui obtient une copie de ce logiciel et des fichiers de documentation associés (le « Logiciel ») de disposer du Logiciel sans restriction. Cela inclut, mais sans s’y limiter, les droits d’utilisation, de copie, d’édition, de fusion, de publication, de distribution, de sous-licence et/ou de vente de copies du Logiciel. Cette autorisation est également accordée aux personnes à qui le Logiciel est fourni, sous réserve des conditions suivantes :
+Cette licence autorise, gratuitement, toute personne qui obtient une copie de ce logiciel et des fichiers de documentation associés (le « Logiciel ») à traiter le Logiciel sans restriction. Cette licence inclut, sans s’y limiter, les droits d’utilisation, de copie, de modification, de fusion, de publication, de distribution, de cession sous-licence et/ou de vente de copies du Logiciel. Et, pour permettre aux personnes auxquelles le Logiciel est fourni de le faire, sous réserve des conditions suivantes :
 
-La note sur les droits d’auteur ci-dessus et cet avis d’autorisation doivent être inclus dans toutes les copies ou parties substantielles du logiciel.
+La notification de copyright ci-dessus et cette notification d’autorisation doivent être incluses dans toutes les copies ou parties substantielles du Logiciel.
 
-LE LOGICIEL EST FOURNI « EN L’ÉTAT », SANS GARANTIE D’AUCUNE SORTE, EXPRESSE OU IMPLICITE. CELA INCLUT, SANS S’Y LIMITER, LES GARANTIES DE COMMERCIALISATION, DE CONFORMITÉ À UN OBJECTIF PARTICULIER ET DE NON CONTREFAÇON. EN AUCUN CAS, LES AUTEURS, LES AUTRICES OU LES PERSONNES TITULAIRES DE DROITS D’AUTEUR OU D’AUTRICE NE SONT RESPONSABLES D’UNE QUELCONQUE RÉCLAMATION, D’UN QUELCONQUE DOMMAGE OU D’UNE QUELCONQUE RESPONSABILITÉ. ET CE DANS LE CADRE D’UNE ACTION CONTRACTUELLE, DÉLICTUELLE OU AUTRE, DÉCOULANT DU LOGICIEL OU EN RAPPORT AVEC CELUI-CI. OU DE L’UTILISATION OU D’AUTRES OPÉRATIONS DU LOGICIEL.
+LE LOGICIEL EST FOURNI « EN L’ÉTAT », SANS GARANTIE D’AUCUNE SORTE, EXPRESSE OU IMPLICITE. ELLE INCLUT, SANS S&#39;Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE, D&#39;ADÉQUATION À UN USAGE PARTICULIER ET DE NON-VIOLATION. EN AUCUN CAS, LES AUTEURS OU LES TITULAIRES DU DROIT D&#39;AUTEUR NE PEUVENT ÊTRE TENUS RESPONSABLES DES RÉCLAMATIONS, DOMMAGES OU AUTRES RESPONSABILITÉS. QU&#39;IL S&#39;AGISSE D&#39;UNE ACTION FONDÉE SUR LA RESPONSABILITÉ CONTRACTUELLE, LA RESPONSABILITÉ DÉLICTUELLE OU AUTREMENT, QUI DÉCOULE DU LOGICIEL, EST LIÉE À CE LOGICIEL OU EN RÉSULTE. OU L’UTILISATION OU D’AUTRES INTERVENTIONS DANS LE LOGICIEL.
